@@ -68,8 +68,8 @@ print(result)
 
 ### OUTPUT:
 
-<img width="1140" height="297" alt="Screenshot 2026-12-01 093929" src="https://github.com/user-attachments/assets/bd424012-e3ec-4cd2-9b30-4e2ab3bc4f48" />
 
+<img width="1117" height="288" alt="Screenshot 2026-12-01 094150" src="https://github.com/user-attachments/assets/b4503a73-5eca-4827-ace5-531be17aa00d" />
 
 
 
