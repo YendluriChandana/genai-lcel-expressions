@@ -5,6 +5,10 @@ To design and implement a LangChain Expression Language (LCEL) expression that u
 
 ### PROBLEM STATEMENT:
 
+
+To develop a simple text generation application using LangChain Expression Language (LCEL) by integrating a prompt template, a language model, and an output parser. The application should accept user inputs such as topic and language as prompt parameters, generate relevant content using the language model, and display the output in a clear and structured format. The functionality of the application is tested using different inputs to verify the accuracy and consistency of the generated responses.
+
+
 ### DESIGN STEPS:
 
 #### STEP 1:
